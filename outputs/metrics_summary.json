@@ -1,0 +1,117 @@
+{
+  "snapshot_date": "2025-12-31",
+  "n_customers": 420,
+  "n_transactions_rows": 17866,
+  "features_used": [
+    "recency_days",
+    "frequency_log1p",
+    "monetary_log1p",
+    "avg_order_value_log1p"
+  ],
+  "scaling": "StandardScaler (after log1p on skewed features)",
+  "kmeans": {
+    "selected_k": 6,
+    "silhouette": 0.4991,
+    "selection_table": [
+      {
+        "k": 2,
+        "inertia": 833.4448298016231,
+        "silhouette": 0.44471614419906663
+      },
+      {
+        "k": 3,
+        "inertia": 635.0510423198218,
+        "silhouette": 0.43718809914861206
+      },
+      {
+        "k": 4,
+        "inertia": 466.7218869031081,
+        "silhouette": 0.4681937720260257
+      },
+      {
+        "k": 5,
+        "inertia": 332.8385634173791,
+        "silhouette": 0.4854965546437265
+      },
+      {
+        "k": 6,
+        "inertia": 255.3028503116265,
+        "silhouette": 0.49917212944115213
+      },
+      {
+        "k": 7,
+        "inertia": 217.8200204449426,
+        "silhouette": 0.47719201154256413
+      }
+    ]
+  },
+  "dbscan_comparison": {
+    "eps": 0.8,
+    "min_samples": 8,
+    "n_clusters": 2,
+    "noise_rate": 0.06428571428571428,
+    "silhouette_ex_noise": 0.24922076689538572
+  },
+  "segments": [
+    {
+      "persona": "Champions (retain & upsell)",
+      "customers": 65,
+      "customer_share_pct": 15.48,
+      "revenue_share_pct": 56.62,
+      "median_recency_days": 30.0,
+      "median_frequency": 39.0,
+      "median_monetary": 7292665.61,
+      "median_avg_order_value": 188382.9,
+      "recommended_action": "Priority retention: dedicated account manager, loyalty perks, early access, cross-sell higher-margin bundles."
+    },
+    {
+      "persona": "Loyal Regulars (grow basket)",
+      "customers": 120,
+      "customer_share_pct": 28.57,
+      "revenue_share_pct": 19.73,
+      "median_recency_days": 63.5,
+      "median_frequency": 16.5,
+      "median_monetary": 1469815.32,
+      "median_avg_order_value": 88047.7,
+      "recommended_action": "Grow value: bundle offers, volume thresholds, reorder reminders, category expansion."
+    },
+    {
+      "persona": "High-Value At Risk (win back)",
+      "customers": 73,
+      "customer_share_pct": 17.38,
+      "revenue_share_pct": 18.06,
+      "median_recency_days": 120.0,
+      "median_frequency": 7.0,
+      "median_monetary": 2049683.7,
+      "median_avg_order_value": 281291.71,
+      "recommended_action": "Urgent win-back: personal outreach, time-bound incentive, diagnose service/price issues."
+    },
+    {
+      "persona": "Dormant Low Value (low-cost nurture)",
+      "customers": 88,
+      "customer_share_pct": 20.95,
+      "revenue_share_pct": 3.71,
+      "median_recency_days": 358.0,
+      "median_frequency": 7.0,
+      "median_monetary": 360402.53,
+      "median_avg_order_value": 51971.99,
+      "recommended_action": "Low-cost automated nurture only; avoid heavy discounts, prioritize list hygiene."
+    },
+    {
+      "persona": "Hibernating Low-Spend (nurture)",
+      "customers": 74,
+      "customer_share_pct": 17.62,
+      "revenue_share_pct": 1.89,
+      "median_recency_days": 131.0,
+      "median_frequency": 5.0,
+      "median_monetary": 206434.12,
+      "median_avg_order_value": 40469.95,
+      "recommended_action": "Low-cost automated reactivation: replenishment reminder, small basket incentive, monitor for return."
+    }
+  ],
+  "notes": [
+    "Synthetic SME transaction data (seed=20261204) for demonstration; replace with a real transaction export using the same schema.",
+    "Outliers are retained; skewed frequency/monetary/avg-order features are log1p-transformed before scaling and clustering.",
+    "DBSCAN is included as a density-based comparison; K-means is used for final personas due to clearer segment coverage and interpretability."
+  ]
+}

@@ -1,0 +1,6 @@
+persona,customers,customer_share_pct,revenue_share_pct,median_recency_days,median_frequency,median_monetary,median_avg_order_value,recommended_action
+Champions (retain & upsell),65,15.48,56.62,30.0,39.0,7292665.61,188382.9,"Priority retention: dedicated account manager, loyalty perks, early access, cross-sell higher-margin bundles."
+Loyal Regulars (grow basket),120,28.57,19.73,63.5,16.5,1469815.32,88047.7,"Grow value: bundle offers, volume thresholds, reorder reminders, category expansion."
+High-Value At Risk (win back),73,17.38,18.06,120.0,7.0,2049683.7,281291.71,"Urgent win-back: personal outreach, time-bound incentive, diagnose service/price issues."
+Dormant Low Value (low-cost nurture),88,20.95,3.71,358.0,7.0,360402.53,51971.99,"Low-cost automated nurture only; avoid heavy discounts, prioritize list hygiene."
+Hibernating Low-Spend (nurture),74,17.62,1.89,131.0,5.0,206434.12,40469.95,"Low-cost automated reactivation: replenishment reminder, small basket incentive, monitor for return."

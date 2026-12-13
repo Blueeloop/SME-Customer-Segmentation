@@ -101,7 +101,3 @@ Input schema: `docs/data_dictionary.md`.
 - K-means assumes compact clusters after scaling; DBSCAN is sensitive to density/eps and produced coarse clusters here.
 - Persona rules are transparent but should be validated with domain stakeholders.
 - Next steps: add customer-lifetime-value/margin features, stability checks across time windows, and campaign lift measurement (A/B or holdout).
-
-## Author
-
-**Ajayi Ayomide Samuel**
